@@ -327,3 +327,31 @@ Developed as a hands-on data engineering and full-stack analytics project.
 Olufunsho Paul
 
 **FinTrack – Turning Transaction Data into Actionable Insights.**
+
+
+## Application Screenshots
+
+### Dashboard Overview
+The main dashboard provides a summary of transaction performance, financial activity, and monthly trends.
+
+![FinTrack Dashboard](docs/screenshots/dashboard-overview.png)
+
+### Transaction Management
+Search, filter, and monitor individual transactions by transaction status and payment method.
+
+![Transaction Management](docs/screenshots/transactions.png)
+
+### Analytics
+Visualize transaction trends, transaction status distribution, and payment channel performance.
+
+![FinTrack Analytics](docs/screenshots/analytics.png)
+
+### Payment Methods
+Compare successful transaction activity across different payment channels.
+
+![Payment Methods](docs/screenshots/payment-methods.png)
+
+### Pipeline Monitoring
+Monitor ETL executions, processing statistics, execution duration, and pipeline history.
+
+![Pipeline Monitoring](docs/screenshots/pipeline-monitoring.png)
