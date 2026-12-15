@@ -11,7 +11,7 @@ PROCESSED_FILE = PROJECT_ROOT / "data" / "processed" / "transactions_cleaned.csv
 
 
 def transform_transactions():
-    """Clean and transform the raw transaction data."""
+    """Clean and transform raw transaction data."""
 
     # 1. Check and load the raw CSV file
     if not RAW_FILE.exists():
@@ -70,9 +70,14 @@ def transform_transactions():
     print("\nTRANSFORMATION COMPLETED")
     print("Cleaned dataset shape:", transactions.shape)
     print("Missing values:", transactions.isnull().sum().sum())
-    print("Duplicate transaction IDs:",
-          transactions["transaction_id"].duplicated().sum())
+    print(
+        "Duplicate transaction IDs:",
+        transactions["transaction_id"].duplicated().sum()
+    )
     print("Saved to:", PROCESSED_FILE)
+
+    # Return the number of cleaned records
+    return len(transactions)
 
 
 if __name__ == "__main__":

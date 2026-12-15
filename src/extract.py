@@ -11,7 +11,7 @@ RAW_FILE = PROJECT_ROOT / "data" / "raw" / "transactions.csv"
 
 
 def extract_transactions():
-    """Read transaction records from the source CSV file."""
+    """Read transaction records and return the number extracted."""
 
     if not RAW_FILE.exists():
         raise FileNotFoundError(
@@ -23,28 +23,26 @@ def extract_transactions():
     print("TRANSACTION DATA PREVIEW")
     print("=" * 40)
 
-    # Display the first five transactions
     print(transactions.head())
 
     print("\nDATASET INFORMATION")
     print("=" * 40)
 
-    # Display the number of rows and columns
     print("Dataset shape:", transactions.shape)
 
-    # Check for missing values
     print("\nMissing values:")
     print(transactions.isnull().sum())
 
-    # Check for duplicate transaction IDs
     print(
         "\nDuplicate transaction IDs:",
         transactions["transaction_id"].duplicated().sum()
     )
 
-    # Display transaction status distribution
     print("\nTransaction status distribution:")
     print(transactions["status"].value_counts())
+
+    # Return the number of raw records extracted
+    return len(transactions)
 
 
 if __name__ == "__main__":

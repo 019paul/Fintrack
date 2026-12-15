@@ -27,3 +27,11 @@ data/processed/
 # Operating system files
 .DS_Store
 Thumbs.db
+# Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend production build
+frontend/dist/
+# Root production build
+/dist/
